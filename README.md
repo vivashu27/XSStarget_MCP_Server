@@ -197,6 +197,3 @@ Contributions are welcome! Feel free to:
 
 This tool is intended for **authorized security testing only**. Always obtain proper authorization before testing any web application for vulnerabilities. The authors are not responsible for misuse of this tool.
 
-## License
-
-MIT License
